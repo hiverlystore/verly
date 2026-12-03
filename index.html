@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#fff8fa">
+<meta name="description" content="Hiverly Store: aplikasi premium, nokos, Robux, dan top up Mobile Legends. Safe and trusted.">
+<title>Hiverly Store - safe and trusted</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Nunito:wght@400;600;700;800&display=swap">
+<style>
+:root{--bg:#fff8fa;--card:#fff;--ink:#4a2c3a;--mut:#8a6577;--rose:#c93f73;--pk:#ff8db4;--pk2:#ffc4d8;--blush:#ffeef4;--line:#f6d9e4;--b1:#e8608f;--b2:#cf3f72;--peach:#ffe6d6;--lav:#ede6ff;--mint:#dcf5ea;--butter:#fff3cc;--sky:#e0f1ff;--okb:#dcf5e6;--ok:#1f7a45;--wnb:#fff0c9;--wn:#8a5a00;--rdb:#ffe1e1;--rd:#a12a2a;--sh:0 10px 30px rgba(214,80,130,.12);color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;font:400 16px/1.6 Nunito,system-ui,sans-serif;color:var(--ink);background:radial-gradient(620px 420px at 88% -4%,#ffe0ec 0,transparent 70%),radial-gradient(520px 400px at -8% 22%,#ffeadb 0,transparent 70%),radial-gradient(540px 420px at 104% 68%,#ece4ff 0,transparent 70%),var(--bg);background-attachment:fixed;padding-bottom:calc(env(safe-area-inset-bottom,0px) + 110px)}
+h1,h2,h3{font-family:Fredoka,"Nunito",sans-serif;margin:0}
+a{color:var(--rose)}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+[hidden]{display:none!important}
+.cat{width:36px;height:32px;display:block}
+/* header */
+.top{position:sticky;top:0;z-index:30;padding:calc(env(safe-area-inset-top,0px) + 10px) 12px 0}
+.pill{max-width:880px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px;background:rgba(255,255,255,.86);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:999px;padding:7px 8px 7px 8px;box-shadow:var(--sh)}
+.id{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit;min-width:0}
+.av{position:relative;width:46px;height:46px;border-radius:50%;background:var(--blush);display:grid;place-items:center;flex:none;overflow:hidden;border:2px solid var(--pk2)}
+.av .cat{width:34px;height:30px}
+.av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.nm{font:600 19px/1.1 Fredoka,sans-serif;display:block}
+.id small{display:block;font-size:12px;color:var(--mut);font-weight:700}
+.acts{display:flex;gap:8px;flex:none}
+.ib{position:relative;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);font-size:20px;display:grid;place-items:center;cursor:pointer;text-decoration:none;color:inherit}
+.ib.wa{background:#2dbd6e;border-color:#2dbd6e;color:#fff}
+.ib em{position:absolute;top:-4px;right:-4px;min-width:20px;height:20px;border-radius:10px;background:var(--b2);color:#fff;font:700 12px/20px Nunito;text-align:center;font-style:normal}
+.w{max-width:880px;margin:0 auto;padding:0 18px}
+.view{padding-top:18px}
+.ctr{text-align:center}
+/* base blocks */
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:16px 18px;box-shadow:var(--sh);color:inherit;text-decoration:none}
+button.card{font:inherit;text-align:left;cursor:pointer;width:100%}
+.card small,small{display:block;color:var(--mut);font-size:13px}
+.n{font:500 18px/1.3 Fredoka,sans-serif;color:var(--ink);word-break:break-word}
+.ac{color:var(--rose)!important;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:14px}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.btn{display:inline-block;font:600 17px Fredoka,sans-serif;background:linear-gradient(180deg,#f0709c,var(--b2));color:#fff;text-decoration:none;border:0;border-radius:999px;padding:12px 28px;box-shadow:0 10px 22px rgba(207,63,114,.3);cursor:pointer;text-align:center;margin:6px;transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.btn.alt{background:var(--card);color:var(--rose);border:1.5px solid var(--pk2);box-shadow:none}
+.btn.blk{display:block;width:100%;margin:6px 0}
+.tg{display:inline-block;background:var(--blush);color:var(--rose);border-radius:999px;padding:0 10px;font-size:11px;font-weight:800;letter-spacing:.06em;vertical-align:middle}
+.sh{font:600 24px/1.2 Fredoka,sans-serif;margin:40px 0 4px}
+.sh::before{content:"\2661";color:var(--pk);margin-right:8px}
+.sh+p{margin:0 0 14px;color:var(--mut)}
+.pgt{font:600 34px/1.1 Fredoka,sans-serif;margin:12px 0 6px}
+.sub{color:var(--mut);margin:0 0 14px}
+.empty{text-align:center;color:var(--mut);padding:20px 0;grid-column:1/-1}
+.empty .cat{margin:0 auto 6px;width:56px;height:50px}
+/* hero */
+.hero{position:relative;text-align:center;padding-top:6px}
+.greet{display:flex;align-items:flex-end;justify-content:center;gap:10px}
+.cat.big{width:96px;height:86px;animation:bob 3.4s ease-in-out infinite}
+.bubble{background:#fff;border:1px solid var(--line);border-radius:22px 22px 22px 6px;padding:10px 16px;font-weight:700;box-shadow:var(--sh);text-align:left;max-width:220px;margin-bottom:18px}
+h1{font:600 clamp(44px,13vw,70px)/1.02 Fredoka,sans-serif;margin:16px 0 2px;background:linear-gradient(135deg,#ff7fae,#d44a86);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tagline{display:inline-block;font:500 19px Fredoka,sans-serif;color:var(--rose);text-decoration:underline wavy var(--pk);text-underline-offset:6px;margin:0 0 14px}
+.lead{max-width:520px;margin:0 auto 18px;color:var(--mut);font-size:17px}
+.chip2{display:inline-block;margin:6px 0 4px;font-weight:700;font-size:14px;text-decoration:none;background:#fff;border:1px dashed var(--pk);border-radius:999px;padding:4px 16px}
+.bn{position:relative;margin:24px auto 0;max-width:660px;border-radius:32px;overflow:hidden;border:5px solid #fff;box-shadow:0 18px 44px rgba(214,80,130,.22);background:var(--blush)}
+.bn img{display:block;width:100%;height:auto}
+.fb{padding:34px 10px;font:600 38px Fredoka,sans-serif;color:var(--rose)}
+.cnt{display:inline-block;margin-top:16px;background:var(--butter);border-radius:999px;padding:4px 18px;font-weight:800;font-size:14px}
+.sp{position:absolute;color:var(--pk);font-size:20px;animation:tw 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px)}}
+@keyframes tw{50%{opacity:.25;transform:scale(.7)}}
+/* tiles */
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.tile{border:0;border-radius:26px;padding:16px 14px;cursor:pointer;text-align:left;font:inherit;color:var(--ink);transition:transform .15s}
+.tile:active{transform:scale(.97)}
+.tile .e{width:46px;height:46px;border-radius:16px;background:rgba(255,255,255,.75);display:grid;place-items:center;font-size:24px;margin-bottom:10px}
+.tile .n{font-size:17px}.tile small{color:rgba(74,44,58,.7)}
+.t0{background:#ffe1ec}.t1{background:var(--peach)}.t2{background:var(--lav)}.t3{background:var(--mint)}.t4{background:var(--butter)}.t5{background:var(--sky)}
+/* rail */
+.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:18px;padding:4px 18px 16px;margin:0 -18px;scrollbar-width:none}
+.rail>*{flex:0 0 150px;scroll-snap-align:start}
+.rk{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--blush);color:var(--rose);font:600 13px Fredoka;margin-bottom:8px}
+/* coupon + why */
+.coupon{display:flex;background:var(--butter);border-radius:24px;overflow:hidden;box-shadow:var(--sh)}
+.coupon .l{display:grid;place-items:center;padding:0 16px;background:linear-gradient(180deg,#ffb4cf,#f48ab0);font-size:28px}
+.coupon .r{flex:1;padding:14px 18px;border-left:2px dashed #eccf7c}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.why .n{font-size:15px}.why small{font-size:12px}
+.why .card{text-align:center;padding:14px 10px}.why .e{font-size:28px;display:block}
+/* bubbles social */
+.bub{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
+.bub a{text-decoration:none;color:inherit;text-align:center;width:92px}
+.bub .c{width:66px;height:66px;border-radius:50%;display:grid;place-items:center;font-size:28px;margin:0 auto 6px;box-shadow:var(--sh);font-weight:800;color:var(--rose);font-family:Fredoka}
+.bub b{display:block;font:500 15px Fredoka}.bub small{font-size:12px;word-break:break-all}
+/* pricelist */
+.q,.in{width:100%;border:1.5px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:12px 20px;font:inherit;margin:0 0 10px}
+textarea.in{border-radius:22px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 14px;scrollbar-width:none}
+.cp2{flex:none;border:1.5px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:7px 18px;font:600 15px Fredoka,sans-serif;cursor:pointer}
+.cp2[aria-pressed=true]{background:linear-gradient(180deg,#f0709c,var(--b2));border-color:transparent;color:#fff}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px;align-items:start}
+details{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:var(--sh)}
+summary{padding:14px 18px;font:500 19px Fredoka,sans-serif;cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary em{font:700 12px Nunito,sans-serif;font-style:normal;color:var(--rose);background:var(--blush);border-radius:999px;padding:2px 10px;margin-left:auto;white-space:nowrap}
+summary::after{content:"+";color:var(--rose);font-size:24px;line-height:1}
+details[open] summary::after{content:"\2212"}
+details[open] summary{background:var(--blush)}
+.g{padding:4px 12px 12px}
+.gn{margin:12px 6px 2px;color:var(--rose);font-weight:800;font-size:14px}
+.row{display:flex;align-items:center;gap:10px;width:100%;padding:8px 10px;border:0;background:none;border-radius:16px;color:inherit;font-size:15px;text-align:left;cursor:pointer}
+.row:hover,.row:active{background:var(--blush)}
+.row span{flex:1}.row b{color:var(--rose);white-space:nowrap}
+.row i{flex:none;width:28px;height:28px;border-radius:50%;background:linear-gradient(180deg,#f0709c,var(--b2));color:#fff;display:grid;place-items:center;font-style:normal;font-weight:800}
+/* info */
+.steps{list-style:none;counter-reset:s;padding:0;margin:0;position:relative}
+.steps::before{content:"";position:absolute;left:19px;top:20px;bottom:20px;border-left:2px dashed var(--pk2)}
+.steps li{counter-increment:s;position:relative;padding:8px 0 18px 56px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:2px;width:40px;height:40px;border-radius:50%;background:#fff;border:2px solid var(--pk);color:var(--rose);text-align:center;font:600 18px/36px Fredoka}
+.pay .card{text-align:center}.pay .n{font-size:21px;margin:2px 0 8px;word-break:break-all}
+.qr img{max-width:100%;width:300px;border-radius:20px;border:1px solid var(--line);background:#fff}
+.cp{width:100%;border:0;border-radius:999px;background:linear-gradient(180deg,#f0709c,var(--b2));color:#fff;padding:9px;font:600 15px Fredoka,sans-serif;cursor:pointer}
+.note{background:var(--mint);border-radius:22px;padding:12px 18px;margin-top:16px}
+.note ul,.ls{margin:6px 0 0;padding-left:20px}.ls li{margin-bottom:6px}
+.old{text-decoration:line-through;color:var(--mut);margin-right:8px}
+.lcard{background:linear-gradient(135deg,#ffd3e4,#ffe9d6);border-radius:28px;padding:18px;box-shadow:var(--sh)}
+.stp{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.stp i{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.6);display:grid;place-items:center;font-style:normal;font-size:13px;font-weight:800;color:var(--mut)}
+.stp i.on{background:#fff;color:var(--b2);font-size:18px;box-shadow:0 3px 8px rgba(207,63,114,.2)}
+.gt{margin:26px 0 10px;font:600 21px Fredoka,sans-serif;color:var(--rose)}
+footer{text-align:center;color:var(--mut);font-size:14px;margin:44px 0 0}
+footer .cat{margin:0 auto 6px;width:48px;height:42px}
+footer button{background:none;border:0;color:var(--rose);font:700 14px Nunito,sans-serif;text-decoration:underline;cursor:pointer}
+/* dock, cart, sheet, modal */
+.dock{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom,0px) + 12px);z-index:40;display:flex;gap:2px;padding:6px;background:rgba(255,255,255,.9);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:999px;box-shadow:0 14px 34px rgba(214,80,130,.28);max-width:calc(100% - 16px)}
+.dock a{display:flex;align-items:center;justify-content:center;gap:6px;height:44px;min-width:42px;padding:0;border-radius:999px;text-decoration:none;color:var(--ink);font:600 14px Fredoka,sans-serif;white-space:nowrap}
+.dock a i{font-style:normal;font-size:21px}
+.dock a span{display:none}
+.dock a[aria-current=page]{background:linear-gradient(135deg,#ff9bbd,var(--b2));color:#fff;padding:0 16px 0 12px}
+.dock a[aria-current=page] span{display:inline}
+.cbar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom,0px) + 84px);z-index:35;border:0;background:var(--ink);color:#fff;border-radius:999px;padding:10px 22px;font:600 15px Fredoka,sans-serif;cursor:pointer;box-shadow:0 10px 24px rgba(74,44,58,.3);white-space:nowrap}
+.ov{position:fixed;inset:0;z-index:70;background:rgba(74,44,58,.4);display:flex;align-items:flex-end;justify-content:center}
+.ov.md{align-items:center;padding:18px;z-index:80}
+.sb,.mc{background:#fff;width:100%;max-width:520px;border-radius:30px 30px 0 0;padding:20px 20px calc(env(safe-area-inset-bottom,0px) + 20px);max-height:88vh;overflow:auto}
+.mc{border-radius:32px;text-align:center;position:relative}
+.mc h2{font-size:30px;margin:6px 0 8px}.mc p{color:var(--mut)}
+.mc .cat{width:92px;height:82px;margin:0 auto 6px}
+.mc .x2{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;border:0;background:var(--blush);font-size:16px;cursor:pointer;color:var(--ink)}
+.hello{display:inline-block;background:var(--blush);color:var(--rose);border-radius:999px;padding:3px 16px;font-weight:800;font-size:13px}
+.sbh{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.sbh h3{font-size:24px}.sbh button,.lnk{border:0;background:none;color:var(--rose);font:700 15px Nunito,sans-serif;cursor:pointer;text-decoration:underline}
+.ci{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.qt{display:flex;align-items:center;gap:10px;font-weight:800}
+.qt button{width:32px;height:32px;border-radius:50%;border:1.5px solid var(--line);background:#fff;color:var(--rose);font-weight:800;cursor:pointer}
+.tot{display:flex;justify-content:space-between;font:600 19px Fredoka,sans-serif;margin:14px 0}
+.toast{position:fixed;top:calc(env(safe-area-inset-top,0px) + 76px);left:50%;transform:translateX(-50%);z-index:90;background:var(--ink);color:#fff;border-radius:999px;padding:8px 20px;font-weight:700}
+/* owner */
+.own{position:fixed;inset:0;z-index:60;overflow:auto;background:var(--bg);padding:calc(env(safe-area-inset-top,0px) + 14px) 14px 50px}
+.own>div{max-width:780px;margin:0 auto}
+.oh{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;background:linear-gradient(135deg,#ffd3e6,#f1dcf7);border-radius:30px;padding:18px 22px;margin-bottom:14px}
+.oh h2{font-size:26px}.oh p{margin:2px 0 0;color:var(--mut)}.oh small{text-align:right}
+.big{font:600 30px/1.15 Fredoka,sans-serif;margin:2px 0}
+.os{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:16px 2px 6px;scrollbar-width:none}
+.tabs button{flex:none;border:1.5px solid var(--line);background:#fff;color:var(--mut);border-radius:999px;padding:7px 20px;font:600 16px Fredoka,sans-serif;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--blush);color:var(--rose);border-color:var(--pk)}
+.tb{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:24px}
+table{width:100%;border-collapse:collapse;min-width:620px;font-size:15px}
+th{text-align:left;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--mut);padding:14px 12px;border-bottom:1px solid var(--line)}
+td{padding:12px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+.bg{display:inline-block;font-size:12px;font-weight:800;border-radius:999px;padding:0 10px;margin-top:3px}
+.bg.Aktif{background:var(--okb);color:var(--ok)}.bg.Segera{background:var(--wnb);color:var(--wn)}.bg.Habis{background:var(--rdb);color:var(--rd)}
+.mb{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.mb button,.mb a,.x{border:1.5px solid var(--line);background:#fff;color:var(--rose);border-radius:999px;padding:3px 14px;font:700 14px Nunito,sans-serif;cursor:pointer;text-decoration:none}
+.bars{display:flex;align-items:flex-end;gap:10px;height:120px;margin:10px 0}
+.bars div{flex:1;text-align:center;font-size:12px;color:var(--mut)}
+.bars span{display:block;background:var(--pk);border-radius:10px 10px 0 0;min-height:3px;margin-bottom:3px}
+.pb{height:14px;border-radius:999px;background:var(--blush);overflow:hidden;margin:8px 0}
+.pb i{display:block;height:100%;background:linear-gradient(90deg,#ff9bbd,var(--b2))}
+.fm{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}.fm .in{border-radius:18px}.fm .w2{grid-column:1/-1}
+.err{color:var(--rd);font-weight:700}
+@media(max-width:560px){.oh{flex-direction:column}.oh small{text-align:left}.big{font-size:26px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="cat" viewBox="0 0 100 88"><path d="M12 48 L15 10 L45 29 Z" fill="#fff" stroke="#ef8fb0" stroke-width="3.5" stroke-linejoin="round"/><path d="M88 48 L85 10 L55 29 Z" fill="#fff" stroke="#ef8fb0" stroke-width="3.5" stroke-linejoin="round"/><path d="M21 38 L22 21 L36 30 Z" fill="#ffc4d8"/><path d="M79 38 L78 21 L64 30 Z" fill="#ffc4d8"/><ellipse cx="50" cy="57" rx="40" ry="29" fill="#fff" stroke="#ef8fb0" stroke-width="3.5"/><ellipse cx="25" cy="65" rx="7" ry="4.5" fill="#ffb5cd" opacity=".85"/><ellipse cx="75" cy="65" rx="7" ry="4.5" fill="#ffb5cd" opacity=".85"/><circle cx="35" cy="55" r="4.2" fill="#4a2c3a"/><circle cx="65" cy="55" r="4.2" fill="#4a2c3a"/><circle cx="36.3" cy="53.6" r="1.3" fill="#fff"/><circle cx="66.3" cy="53.6" r="1.3" fill="#fff"/><path d="M47 61 h6 l-3 3.2z" fill="#ef8fb0"/><path d="M43 67 q3.5 4 7 0 q3.5 4 7 0" fill="none" stroke="#4a2c3a" stroke-width="2.6" stroke-linecap="round"/></symbol></svg>
+
+<header class="top"><div class="pill"><a class="id" href="#home"><span class="av"><svg class="cat" aria-hidden="true"><use href="#cat"/></svg><img src="avatar.jpg" alt="" onerror="this.remove()"></span><span><b class="nm">hiverly store</b><small>safe and trusted</small></span></a><div class="acts"><button class="ib" id="cb" aria-label="Buka keranjang">&#128722;<em id="cn" hidden>0</em></button><a class="ib wa" id="wa" target="_blank" rel="noopener" href="#" aria-label="Chat WhatsApp">&#128172;</a></div></div></header>
+
+<main class="w">
+<section class="view" id="v-home">
+<div class="hero">
+<span class="sp" style="top:4px;left:4%">&#10022;</span><span class="sp" style="top:34px;right:5%;animation-delay:1s">&#10024;</span>
+<div class="greet"><svg class="cat big" aria-hidden="true"><use href="#cat"/></svg><div class="bubble">Halo, bestie! Mau cari apa hari ini?</div></div>
+<h1>Hiverly Store</h1>
+<p class="tagline">safe and trusted</p>
+<p class="lead">Aplikasi premium, nokos, Robux, dan top up Mobile Legends, semua ada di sini dengan harga yang jelas.</p>
+<div class="ctr"><a class="btn" href="#price">Lihat pricelist</a><a class="btn alt" id="wa1" target="_blank" rel="noopener" href="#">Chat admin</a></div>
+<a class="chip2" href="#snk">&#9825; baca S&amp;K sebelum checkout ya</a>
+<div class="bn"><img src="banner.jpg" alt="Hiverly Store, safe and trusted" fetchpriority="high" onerror="this.parentNode.innerHTML='<div class=fb>Hiverly Store</div>'"></div>
+<div class="cnt" id="cnt"></div>
+</div>
+<h2 class="sh">Mau cari apa?</h2><p>Pilih kategori, langsung lihat harganya.</p><div class="tiles" id="cats"></div>
+<h2 class="sh">Sering diorder</h2><p>Favorit pembeli Hiverly.</p><div class="rail" id="topl"></div>
+<h2 class="sh">Harga promo</h2><p>Promo terbatas, cek tanggal berakhirnya.</p><div class="g2" id="prm"></div>
+<h2 class="sh">Kenapa Hiverly</h2><div class="why"><div class="card"><span class="e">&#128722;</span><div class="n">Harga jelas</div><small>Semua tertulis di pricelist</small></div><div class="card"><span class="e">&#128172;</span><div class="n">Fast response</div><small>Chat admin lewat WhatsApp</small></div><div class="card"><span class="e">&#128737;&#65039;</span><div class="n">Ada garansi</div><small>Sesuai ketentuan</small></div></div>
+<h2 class="sh">Ikuti kami</h2><p>Update, promo, dan info stok.</p><div class="bub" id="soc"></div>
+</section>
+
+<section class="view" id="v-price" hidden>
+<h2 class="pgt">Pricelist</h2><p class="sub">Ketuk harga untuk masuk keranjang, lalu kirim order ke WhatsApp.</p>
+<input class="q" id="q" type="search" placeholder="Cari produk, misalnya Netflix" aria-label="Cari produk">
+<div class="chips" id="chips"></div>
+<div id="list"></div>
+</section>
+
+<section class="view" id="v-loyal" hidden>
+<h2 class="pgt">Loyalty Card</h2><p class="sub" id="lysub"></p>
+<input class="in" id="lq" placeholder="Ketik nama kamu untuk cek kartu" aria-label="Cek loyalty card"><div id="lc"></div>
+<div class="gt">Peringkat pembeli</div><div id="rk"></div>
+</section>
+
+<section class="view" id="v-testi" hidden>
+<h2 class="pgt">Testimoni</h2><p class="sub">Kata mereka yang sudah order.</p>
+<div class="g2" id="tl"></div><div class="ctr"><a class="btn" id="tk" target="_blank" rel="noopener" href="#">Kirim testimoni kamu</a></div>
+<h2 class="sh" id="saran">Kritik dan saran</h2><p>Beri rating dan masukan, kami baca semuanya.</p>
+<div style="max-width:520px"><input class="in" id="sn1" placeholder="Nama kamu" aria-label="Nama">
+<select class="in" id="sn2" aria-label="Rating"><option value="5">Rating 5 dari 5</option><option value="4">Rating 4 dari 5</option><option value="3">Rating 3 dari 5</option><option value="2">Rating 2 dari 5</option><option value="1">Rating 1 dari 5</option></select>
+<textarea class="in" id="sn3" rows="3" placeholder="Tulis kritik atau saranmu" aria-label="Kritik dan saran"></textarea>
+<a class="btn blk" id="sn4" target="_blank" rel="noopener" href="#">Kirim lewat WhatsApp</a></div>
+</section>
+
+<section class="view" id="v-rec" hidden>
+<h2 class="pgt">Rekomendasi film</h2><p class="sub">Tonton lewat akun premium yang kamu beli di sini.</p>
+<div class="grid" id="fl"></div>
+</section>
+
+<section class="view" id="v-info" hidden>
+<h2 class="pgt">Info</h2>
+<h2 class="sh" id="cara">Cara order</h2>
+<ol class="steps"><li><b>Pilih produk.</b> Buka pricelist, pilih durasi, lalu ketuk harganya.</li><li><b>Cek keranjang.</b> Kirim order ke WhatsApp admin.</li><li><b>Bayar.</b> Lewat QRIS, e-wallet, atau bank, lalu kirim bukti bayar.</li><li><b>Selesai.</b> Admin memproses dan mengirim detail pesananmu.</li></ol>
+<h2 class="sh" id="bayar">Pembayaran</h2>
+<div class="card qr pay" style="text-align:center" id="qr"></div>
+<div class="gt">E-wallet</div><div class="grid pay" id="ew"></div>
+<div class="gt">Bank</div><div class="grid pay" id="bk"></div>
+<div class="note"><b>Catatan penting</b><ul><li>Kirim screenshot bukti bayar ke admin setelah transfer.</li><li>Cek nama dan nomor tujuan sebelum membayar.</li><li>Biaya admin transfer ditanggung pembeli.</li></ul></div>
+<h2 class="sh" id="garansi">Garansi</h2>
+<div class="card"><ul class="ls" id="gar"></ul></div><div class="ctr"><a class="btn" id="klaim" target="_blank" rel="noopener" href="#">Klaim garansi</a></div>
+<h2 class="sh" id="snk">Syarat dan ketentuan</h2>
+<div class="card"><ol class="ls" id="sn"></ol></div>
+<h2 class="sh" id="kontak">Kontak</h2><div class="bub" id="soc2"></div>
+<footer><svg class="cat" aria-hidden="true"><use href="#cat"/></svg><p>hiverly store. safe and trusted.<br>Harga bisa berubah sewaktu-waktu.</p><button id="oo">Area owner</button></footer>
+</section>
+</main>
+
+<nav class="dock" aria-label="Menu utama"><a href="#home" data-v="home" aria-label="Beranda"><i>&#127968;</i><span>Beranda</span></a><a href="#price" data-v="price" aria-label="Pricelist"><i>&#128717;&#65039;</i><span>Pricelist</span></a><a href="#loyal" data-v="loyal" aria-label="Loyalty card"><i>&#128140;</i><span>Loyalty</span></a><a href="#testi" data-v="testi" aria-label="Testimoni"><i>&#128172;</i><span>Testimoni</span></a><a href="#rec" data-v="rec" aria-label="Rekomendasi film"><i>&#127916;</i><span>Film</span></a><a href="#info" data-v="info" aria-label="Info"><i>&#128161;</i><span>Info</span></a></nav>
+<button class="cbar" id="cbar" hidden><span id="cbt"></span> &#183; Lihat keranjang</button>
+<div class="toast" id="toast" hidden>Masuk keranjang</div>
+
+<div class="ov" id="sheet" hidden><div class="sb">
+<div class="sbh"><h3>Keranjang</h3><button id="sx">Tutup</button></div>
+<div id="cartl"></div>
+<div class="tot"><span>Total</span><b id="ctot"></b></div>
+<input class="in" id="cname" placeholder="Nama kamu (opsional)" aria-label="Nama kamu">
+<a class="btn blk" id="csend" target="_blank" rel="noopener" href="#">Kirim order ke WhatsApp</a>
+<div class="ctr"><button class="lnk" id="cclr">Kosongkan keranjang</button></div>
+</div></div>
+
+<div class="ov md" id="wm" hidden><div class="mc">
+<button class="x2" id="wx" aria-label="Tutup">&#10005;</button>
+<svg class="cat" aria-hidden="true"><use href="#cat"/></svg><span class="hello">&#10024; halo, bestie!</span>
+<h2>Welcome to Hiverly Store</h2>
+<p>Pilih aplikasi, pilih paket dan durasi, masukin keranjang, lalu kirim order ke WhatsApp. Gampang banget!</p>
+<div class="note" style="margin:14px 0">Baca syarat dan ketentuan dulu sebelum checkout ya.</div>
+<a class="btn blk" id="wt" href="#snk">Baca syarat dan ketentuan</a>
+<button class="lnk" id="ws">Langsung belanja</button>
+</div></div>
+
+<div class="own" id="own" hidden><div>
+<div id="og"><div class="card" style="max-width:380px;margin:60px auto;text-align:center"><div class="n">Area owner</div><small style="margin-bottom:10px">Masukkan PIN. Data tersimpan di HP ini saja.</small><input class="in" id="pin" type="password" inputmode="numeric" placeholder="PIN owner" aria-label="PIN owner"><button class="btn blk" id="pgo">Masuk</button><div class="mb" style="justify-content:center"><button id="pcl">Kembali ke toko</button></div></div></div>
+<div id="od" hidden>
+<div class="oh"><div><h2>Halo, Hiverly Store! &#128151;</h2><p>Kelola order, data akun, supplier, dan pengingat garansi.</p></div><small id="otd"></small></div>
+<div class="os" id="os"></div>
+<div class="tabs" id="tabs"></div>
+<div id="ot"></div>
+<div class="mb" style="margin-top:20px"><button id="bk3">Keluar dari area owner</button></div>
+</div></div></div>
+
+<script>
+// Nomor WhatsApp admin, format 62 tanpa tanda + dan tanpa 0 di depan
+const WA="6285182657853";
+
+// ===== CARA MENAMBAH PRODUK (daftar harga ada di bawah ini) =====
+// #Nama Kategori      = kategori baru
+// @Nama Produk        = produk baru (taruh di bawah kategori yang cocok)
+// Nama Grup=label:harga;label:harga   = paket dan harga
+// Harga ditulis dalam ribuan: 25 berarti Rp 25.000. Tulis ? kalau harga "Hubungi admin".
+// Contoh:
+//   @Disney Hotstar
+//   Sharing=1 bulan:25;3 bulan:60
+//   Private=1 bulan:?
+// Jangan ada baris kosong, dan satu paket harus satu baris.
+const DATA=`
+#Streaming
+@Netflix
+1P1U=1 hari:6;3 hari:12;7 hari:18;14 hari:30;1 bulan:45;2 bulan:85;3 bulan:125
+1P2U=1 hari:5;3 hari:8;7 hari:15;14 hari:25;1 bulan:30;2 bulan:55;3 bulan:85
+Sempriv=1 bulan:55
+Anti Limit=1 bulan:60
+Singlescreen=1 bulan:65
+Private=1 bulan (RVISA):180;1 bulan (Legal):200
+@Amazon Prime
+Sharing=1 hari:4;3 hari:8;7 hari:12;1 bulan (4U-5U):15;1 bulan (3U):20;1 bulan (2U):25
+Private=1 bulan:35
+@YouTube
+Famplan=1 bulan:12;2 bulan:20
+Indplan=1 bulan:20;3 bulan (renew):45;3 bulan (no renew):60
+Mixplan=3 bulan:45;4 bulan:55
+@Vidio
+Sharing 2U All Device=1 hari:10;3 hari:15;7 hari:20;1 bulan:35
+Private All Device=1 hari:12;3 hari:18;7 hari:25;1 bulan:55
+Sharing 2U Mobile=1 hari:7;3 hari:12;7 hari:18;1 bulan:30
+Private Mobile=1 hari:10;3 hari:15;7 hari:20;1 bulan:40
+Sharing 2U TV Only=1 hari:5;3 hari:10;7 hari:15;1 bulan:25
+Private TV Only=1 hari:8;3 hari:12;7 hari:20;1 bulan:35
+Platinum Extra Private=1 bulan alldev:70;1 bulan mobile:50
+Ultimate Sharing=1 bulan alldev:87;1 bulan mobile:55
+Ultimate Private=1 bulan alldev:175;1 bulan mobile:95
+@Disney+
+Premium Plan=1 hari 6U:5;3 hari 6U:12;5 hari 6U:15;7 hari 6U:20;1 hari 3U:10;3 hari 3U:15;5 hari 3U:20;7 hari 3U:25;1 bulan 6U:35;1 bulan 5U:40;1 bulan 4U:46;1 bulan 3U:60
+Basic Plan=1 hari 3U:4;3 hari 3U:9;5 hari 3U:13;7 hari 3U:16;1 bulan 3U:35;1 bulan 2U:45
+Private=1 bulan premium:160;1 bulan basic:90
+@HBO
+Standar Sharing=1 hari:5;3 hari:8;7 hari:15;1 bulan:25
+Ultimate/Premium Sharing=1 hari (8U):7;3 hari (8U):12;7 hari (8U):20;1 bulan:35
+Ultimate/Premium Anlim=1 hari:8;3 hari:18;7 hari:25;1 bulan:45
+Private=1 bulan standar:75;1 bulan ultimate/premium:125
+@Viu
+Private Anlim=1 hari:3;3 hari:6;7 hari:10;1 bulan:15;2 bulan:20;3 bulan:25;6 bulan:40;1 tahun:50
+Private Biasa=1 hari:2;3 hari:4;7 hari:8;1 bulan:10;2 bulan:15;3 bulan:20;6 bulan:30;1 tahun:40
+@Youku
+Sharing=1 hari:4;3 hari:7;7 hari:10;1 bulan:15;3 bulan:25;1 tahun:45
+Private=1 bulan:45;3 bulan:85;1 tahun:245
+@Loklok
+Basic Sharing=1 hari (3U):5;3 hari (3U):8;5 hari (3U):11;7 hari (3U):15;1 bulan (3U):27;1 bulan (4U):25
+Standard Sharing=1 hari:8;3 hari:12;7 hari:17;14 hari:26;1 bulan:30
+Basic Private=1 hari:7;3 hari:15;7 hari:20;11 hari:25;1 bulan:60
+Standard Private=1 bulan:85
+@WeTV
+Sharing=1 hari (6U):5;3 hari (6U):7;7 hari (6U):10;1 bulan (8U):14;1 bulan (5U-6U):15;1 bulan (3U/Anlim):25;3 bulan (5U-6U):30
+Private=1 bulan:40
+@iQIYI
+Sharing Standard=1 hari (5U):4;3 hari (5U):8;5 hari (5U):10;1 bulan:15;3 bulan:30;1 tahun:40;1 bulan (Anlim):25
+Sharing Premium=1 hari:5;3 hari:10;5 hari:12;7 hari:15;1 bulan:25;3 bulan:40;1 tahun:55;1 bulan (Anlim):30
+Private=Standar 1 bulan:40;Premium 1 bulan:45
+@Crunchyroll
+Sharing=7 hari:12;14 hari:16;1 bulan:20;1 tahun:35
+Private=7 hari:18;14 hari:24
+@Bstation
+Sharing=1 hari:5;3 hari:8;7 hari:11;1 bulan:15;3 bulan:25;1 tahun:45
+Private=1 bulan:40
+@RCTI+
+Sharing=1 hari (2U):6;3 hari (2U):12;7 hari (2U):15
+Private=1 hari:8;3 hari:15;7 hari:24;1 bulan:35
+@Vision+
+Sharing PayTV=1 hari (2U):6;3 hari (2U):10;7 hari (2U):15;1 bulan:25
+Private PayTV=1 hari:10;3 hari:15;7 hari:20;1 bulan:50
+@BeIN Sport
+=Harga:?
+@Premium Xtream
+=Harga:?
+@GagaOOLala
+Sharing=1 hari:5;3 hari:7;7 hari:12;1 bulan:20;3 bulan:30
+@Mango TV
+Sharing=1 bulan:15
+@Melolo
+Sharing=1 hari:8;7 hari:15;1 bulan:20;3 bulan:30;6 bulan:35;1 tahun:40
+Private=7 hari:30;1 bulan:55
+@DramaWave
+Sharing Login App=1 hari:15;7 hari:55
+Private Login Web=7 hari:35;1 bulan:70
+@ReelShort
+Sharing Login App=1 bulan:20;3 bulan:38;6 bulan:58;1 tahun:84
+@DramaBox
+Sharing=7 hari:15;1 bulan:25;3 bulan:60
+@ShortMax
+Sharing Login App=7 hari:20;1 bulan:25;3 bulan:45;6 bulan:60;1 tahun:90
+Sharing Login Web=7 hari:20;1 bulan:35
+Private Login Web=1 bulan:75
+@NetShort
+Sharing Login Web=7 hari:25;1 bulan:40
+@Viki
+Sharing=1 bulan (plus):20;1 bulan (standard):18
+Private=7 hari:18;1 bulan (plus):40;1 bulan (standard):30
+@Drakor ID
+Sharing=1 bulan:15;3 bulan:35;1 tahun:45
+Private=1 bulan:30;3 bulan:40
+#Education
+@ChatGPT Go
+Sharing=1 hari:6;3 hari:10;7 hari:15;1 bulan:35;3 bulan:80
+Private=1 bulan:65
+@ChatGPT Plus
+Sharing 8U=1 hari:10;3 hari:15;7 hari:20;1 bulan:40;3 bulan:85
+Sharing 5U=1 hari:15;3 hari:20;7 hari:30;1 bulan:55
+Sharing 3U=1 hari:18;3 hari:25;7 hari:35;1 bulan:65
+Private=1 bulan:170
+@Claude Pro
+Sharing 3U=7 hari:65;1 bulan:170
+Sharing 5U=7 hari:60;1 bulan:150
+Private=7 hari:140;1 bulan:400
+@Grok AI
+Private=7 hari:35;1 bulan:?
+@Gemini AI
+Sharing 5U=1 bulan:25
+Famplan / Invite=1 bulan:25;2 bulan:40;3 bulan:55;6 bulan:95;1 tahun:120
+@Kiro AI
+Private=7 hari:?;14 hari:50;1 bulan:?
+@Perplexity AI
+Sharing 5U=1 hari:8;3 hari:15;7 hari:23;1 bulan:40
+Private=1 bulan:?
+@Blackbox AI
+=Harga:?
+@Microsoft 365
+Famplan / Invite=1 bulan:15;2 bulan:25;3 bulan:30;6 bulan:55;1 tahun:60
+Head=1 bulan:45
+@Goodnotes iOS
+=1 tahun:30;Lifetime (garansi 6b):40;Lifetime (garansi 12b):45
+@Duolingo Super
+Famplan / Invite=1 hari:7;3 hari:10;7 hari:15;1 bulan:20;3 bulan:40;6 bulan:70
+Individual Plan=14 hari:18;1 bulan:30;3 bulan:45;6 bulan:60
+Head=1 bulan:45
+@QuillBot
+Sharing 8U=7 hari:15;1 bulan:25
+Sharing 5U=1 hari:5;3 hari:7;7 hari:15;1 bulan:30
+Private=1 bulan:60
+@Grammarly
+Sharing 5U=1 hari:6;3 hari:10;7 hari:25
+Sharing 8U=7 hari:20;1 bulan:25;2 bulan:35;3 bulan:65;1 tahun:75
+Private=1 bulan:55;2 bulan:65;3 bulan:75;6 bulan:100
+Education=2 bulan:35
+@Scribd
+Sharing=1 bulan:15;2 bulan:20;3 bulan:28
+Private=1 bulan:35
+@WPS Office
+Sharing=1 bulan:20;1 tahun:30
+Private=1 bulan:40
+@DeepL Pro
+Sharing=1 hari:7;3 hari:10;7 hari:15;14 hari:25
+Sharing 3U=1 bulan:30;2 bulan:50;3 bulan:65
+Private=1 hari:11;3 hari:15;7 hari:25;14 hari:35;1 bulan:40;2 bulan:70;3 bulan:90
+#Editing
+@CapCut Pro
+Sharing 3U=1 hari:8;3 hari:12;7 hari:17;1 bulan:35
+Sharing 2U=1 hari:9;3 hari:15;7 hari:20;1 bulan:45
+Private=1 hari:10;3 hari:18;7 hari:25;1 bulan:?
+@Canva
+Member=1 hari:3;3 hari:5;7 hari:7;1 bulan:12;2 bulan:14;3 bulan:17;4 bulan:20;5 bulan:24;6 bulan:27;1 tahun garansi 6 bulan:32;1 tahun full garansi:37
+Education=Lifetime garansi 6 bulan:34;Lifetime garansi 12 bulan:40
+@DazzCam iOS
+Lifetime=Garansi 6 bulan:30;Garansi 1 tahun:45
+@CamScanner
+Sharing=1 bulan:20;6 bulan:35;1 tahun:40
+Private=1 bulan:30
+@Alight Motion
+Sharing=1 bulan:15;1 tahun:30
+Private=1 bulan:35;1 tahun:50
+@Beauty Plus
+iOS=Lifetime garansi 6 bulan:33
+Android=Lifetime garansi 6 bulan:33;Lifetime garansi 1 tahun:40
+@PicsArt
+Sharing=1 bulan:15
+Private=1 bulan:25
+@Ibis Paint
+Sharing=6 bulan:30;1 tahun:40
+@InShot
+Sharing=Lifetime garansi 1 tahun:40
+@Lightroom
+Sharing=1 tahun:40
+@Meitu
+Sharing=VIP 7 hari:15;VIP+ 7 hari:25;VIP/VIP+ 1 bulan:?
+Private=VIP 7 hari:25;VIP+ 7 hari:35;VIP/VIP+ 1 bulan:?
+@Oldroll
+Lifetime=Garansi 6 bulan:35;Garansi 1 tahun:45
+@Procreate
+Lifetime=Garansi 6 bulan:35;Garansi 1 tahun:40
+@Remini
+Sharing=1 bulan:20;1 tahun:40
+Private=7 hari:14;1 bulan:35
+@VSCO
+Sharing Plus=6 bulan:25;1 tahun:35
+Sharing Pro=1 tahun:45
+@Wink
+Sharing=7 hari:20;1 bulan:38
+Private=7 hari:25;1 bulan:60
+#Music
+@Apple Music
+Famplan=1 bulan:23;2 bulan:30;3 bulan:38;4 bulan:43
+Individual Plan=1 bulan:30
+@Spotify
+Harian=1 hari:6;3 hari:10;7 hari:18
+Famplan=1 bulan:25;2 bulan:50;3 bulan:70
+Indplan Replace=1 bulan:35;2 bulan:55;3 bulan:75
+Indplan No Replace=1 bulan:45;2 bulan:58;3 bulan:160
+Student=1 bulan:35;2 bulan:70
+Student Legal PPJ=1 bulan:35
+Indplan Legal PPJ=1 bulan:45
+#Lainnya
+@KiloNotes
+Lifetime=Garansi 6 bulan:35
+@Wattpad
+Sharing=1 bulan:15;1 tahun garansi 6 bulan:35
+Private=1 bulan:40
+@GetContact
+=1 bulan:15
+@HMA VPN
+Sharing=1 bulan:20
+Private=1 bulan:35
+@ExpressVPN
+Sharing=1 bulan:25
+Private=1 bulan:40
+@Surfshark VPN
+Sharing=1 bulan:20
+@Windscribe VPN
+Sharing=1 bulan:20
+@iLovePDF
+Sharing=1 bulan:15;1 tahun:35
+Private=1 bulan:35
+@Zoom
+100 Peserta=1 jam:7;1 hari:15;7 hari:45;14 hari:55;1 bulan:75
+300 Peserta=1 jam:15;1 hari:35;7 hari:100;1 bulan:185
+500 Peserta=1 jam:25;1 hari:65;7 hari:250;1 bulan:350
+1000 Peserta=1 jam:45;1 hari:115;7 hari:335;1 bulan:500
+#Nokos
+@Nomor Kosong (Nokos)
+=WhatsApp:10;Telegram:10;Shopee:5;Twitter:5;DANA:5;GoPay:5;Aplikasi lain:?
+#Roblox
+@Robux
+Robux Username=100 robux:20
+Robux Vilog=80 robux:18
+#Mobile Legends
+@Starlight
+=Basic:40;Premium:80
+@Weekly Pass
+=1x1 ID:25;Slow:35;Fast:40
+@Diamond
+=50 Dm:18;100 Dm:36;150 Dm:54;200 Dm:72;250 Dm:90;300 Dm:100
+`;
+
+// ===== Isi data toko di sini. Kosongkan ("") atau [] untuk menyembunyikan =====
+const CFG={
+  pin:"1234",                       // PIN area owner, ganti ya
+  wa:"085182657853", tg:"https://t.me/hiverly", tgh:"@hiverly", x:"https://x.com/kedaimiva", xh:"@kedaimiva",
+  ig:"", igh:"", group:"", channel:"", testiUrl:"",   // opsional: isi link kalau ada
+  qris:"qris.jpg",                  // upload gambar QRIS ke repo dengan nama ini
+  ew:[["DANA","08xxxxxxxxxx","a.n. Nama pemilik"],["GoPay","08xxxxxxxxxx","a.n. Nama pemilik"],["ShopeePay","08xxxxxxxxxx","a.n. Nama pemilik"]],
+  bk:[["SeaBank","xxxxxxxxxxxx","a.n. Nama pemilik"],["BCA","xxxxxxxxxx","a.n. Nama pemilik"]],
+  top:["Netflix","Spotify","CapCut","ChatGPT","Canva","Mobile Legends"],   // contoh, ganti produk terlarismu
+  promo:[{t:"Contoh promo bundling",d:"Beli 2 aplikasi premium sekaligus, gratis tambahan 1 hari.",old:0,now:0,e:"Ganti tanggal berakhir"}],
+  gar:["Garansi berlaku selama masa aktif produk yang kamu beli.","Akun bermasalah diganti atau diperpanjang sesuai sisa durasi.","Produk lifetime mengikuti garansi di katalog, 6 atau 12 bulan.","Garansi batal jika password, email, atau profil akun diubah sendiri.","Klaim wajib menyertakan bukti order."],
+  loyalNeed:10, loyalReward:"hadiah dari owner",
+  loyal:[["Contoh Pembeli",3]],       // [nama, jumlah stempel]
+  tms:[],                           // testimoni: [["Nama","Isi testimoni",5]]
+  film:[["Squid Game","Netflix","Thriller Korea"],["The Last of Us","HBO","Drama survival"],["Demon Slayer","Crunchyroll","Anime aksi"],["Loki","Disney+","Superhero"]],
+  snk:["Baca deskripsi produk sebelum order.","Pembayaran harus lunas sebelum pesanan diproses.","Produk digital yang sudah dikirim tidak bisa dikembalikan.","Dilarang mengubah password, email, atau profil akun kecuali diizinkan admin.","Akun sharing tidak boleh dibagikan ke orang lain.","Admin berhak membatalkan pesanan yang mencurigakan."]
+};
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const link=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t);
+const fm=n=>(n<0?"-":"")+"Rp "+Math.abs(Math.round(n)).toString().replace(/\B(?=(\d{3})+(?!\d))/g,".");
+const rp=p=>p==="?"?"Hubungi admin":fm(p*1000);
+const emp=t=>"<p class=empty><svg class=cat aria-hidden=true><use href=\"#cat\"/></svg>"+t+"</p>";
+const LS={g(k,f){try{const v=JSON.parse(localStorage.getItem(k));return v==null?f:v}catch(e){return f}},s(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const ICON={Streaming:"&#127916;",Education:"&#128218;",Editing:"&#127912;",Music:"&#127925;",Lainnya:"&#10024;",Nokos:"&#128172;","Mobile Legends":"&#9876;&#65039;",Roblox:"&#127918;"};
+
+const D={},ROWS=[];let cat,prod;
+DATA.trim().split("\n").forEach(l=>{
+  if(l[0]=="#"){cat=l.slice(1);D[cat]=[]}
+  else if(l[0]=="@"){prod={n:l.slice(1),c:cat,g:[]};D[cat].push(prod)}
+  else{const i=l.indexOf("=");prod.g.push([l.slice(0,i),l.slice(i+1).split(";").map(x=>{const j=x.lastIndexOf(":");return[x.slice(0,j),x.slice(j+1)]})])}
+});
+const cats=Object.keys(D);
+cats.forEach(c=>D[c].forEach(p=>{
+  p.g.forEach(([gn,rows])=>rows.forEach(x=>{x[2]=ROWS.push({p:p.n,g:gn,l:x[0],pr:x[1]})-1}));
+  p.min=Math.min(...p.g.flatMap(g=>g[1].map(x=>+x[1])).filter(n=>n>0));
+}));
+const nProd=cats.reduce((a,c)=>a+D[c].length,0);
+let cur=cats[0];
+
+// ===== Navigasi antar halaman =====
+const VIEWS=["home","price","loyal","testi","rec","info"];
+function route(){
+  const h=location.hash.slice(1)||"home";let v=VIEWS.includes(h)?h:null,el=null;
+  if(!v){el=$(h);const w=el&&el.closest(".view");v=w?w.id.slice(2):"home"}
+  VIEWS.forEach(x=>$("v-"+x).hidden=x!==v);
+  document.querySelectorAll(".dock a").forEach(a=>a.setAttribute("aria-current",a.dataset.v===v?"page":"false"));
+  if(el)el.scrollIntoView();else window.scrollTo(0,0);
+}
+addEventListener("hashchange",route);
+const goTo=h=>{if(location.hash==="#"+h)route();else location.hash=h};
+
+// ===== Pricelist =====
+function chips(){$("chips").innerHTML=cats.map(c=>"<button class=cp2 aria-pressed="+(c===cur&&!$("q").value)+" data-c=\""+esc(c)+"\">"+(ICON[c]||"")+" "+esc(c)+"</button>").join("")}
+function show(){
+  const q=$("q").value.trim().toLowerCase();let items=[];
+  if(q)cats.forEach(c=>D[c].forEach(p=>{if(p.n.toLowerCase().includes(q)||p.c.toLowerCase().includes(q))items.push(p)}));else items=D[cur];
+  $("list").innerHTML=items.length?items.map(p=>"<details><summary><span>"+esc(p.n)+"</span><em>"+(isFinite(p.min)?"mulai "+fm(p.min*1000):"Hubungi admin")+"</em></summary><div class=g>"+p.g.map(([gn,rows])=>(gn?"<div class=gn>"+esc(gn)+"</div>":"")+rows.map(([lb,pr,id])=>"<button class=row data-a=\""+id+"\"><span>"+esc(lb)+"</span><b>"+rp(pr)+"</b><i>+</i></button>").join("")).join("")+"</div></details>").join(""):emp("Produk tidak ditemukan. Tanya admin saja ya.");
+}
+$("q").oninput=()=>{chips();show()};
+
+// ===== Keranjang =====
+let cart=LS.g("hv_cart",[]);
+const cTotal=()=>cart.reduce((a,c)=>{const r=ROWS[c.id];return a+(r&&r.pr!=="?"?r.pr*1000*c.q:0)},0);
+function drawCart(){
+  cart=cart.filter(c=>ROWS[c.id]&&c.q>0);LS.s("hv_cart",cart);
+  const n=cart.reduce((a,c)=>a+c.q,0);
+  $("cn").hidden=!n;$("cn").textContent=n;$("cbar").hidden=!n;$("cbt").textContent=n+" item, "+fm(cTotal());
+  $("cartl").innerHTML=cart.length?cart.map((c,i)=>{const r=ROWS[c.id];return "<div class=ci><div><b>"+esc(r.p)+"</b><small>"+esc((r.g?r.g+" - ":"")+r.l)+"</small><small class=ac>"+(r.pr==="?"?"Tanya admin":fm(r.pr*1000))+"</small></div><div class=qt><button data-q=\""+i+":-1\" aria-label=\"Kurangi\">-</button><span>"+c.q+"</span><button data-q=\""+i+":1\" aria-label=\"Tambah\">+</button></div></div>"}).join(""):emp("Keranjangmu masih kosong.");
+  $("ctot").textContent=fm(cTotal());
+  const msg="Halo Hiverly Store, saya mau order:\n"+cart.map((c,i)=>{const r=ROWS[c.id];return (i+1)+". "+r.p+(r.g?" - "+r.g:"")+" - "+r.l+" x"+c.q+" = "+(r.pr==="?"?"(tanya harga)":fm(r.pr*1000*c.q))}).join("\n")+"\nTotal: "+fm(cTotal())+"\nNama: "+($("cname").value||"-");
+  $("csend").href=cart.length?link(msg):"#";
+}
+let tt;const toast=t=>{$("toast").textContent=t;$("toast").hidden=false;clearTimeout(tt);tt=setTimeout(()=>$("toast").hidden=true,1400)};
+const openSheet=()=>{drawCart();$("sheet").hidden=false};
+$("cb").onclick=$("cbar").onclick=openSheet;
+$("sx").onclick=()=>$("sheet").hidden=true;
+$("sheet").onclick=e=>{if(e.target.id=="sheet")$("sheet").hidden=true};
+$("cclr").onclick=()=>{cart=[];drawCart()};
+$("cname").oninput=drawCart;
+
+document.addEventListener("click",e=>{
+  const a=e.target.closest("[data-a]"),c=e.target.closest("[data-c]"),s=e.target.closest("[data-s]"),q=e.target.closest("[data-q]"),b=e.target.closest(".cp");
+  if(a){const id=+a.dataset.a,x=cart.find(k=>k.id===id);x?x.q++:cart.push({id,q:1});drawCart();toast("Masuk keranjang")}
+  else if(q){const[i,d]=q.dataset.q.split(":");cart[+i].q+=+d;drawCart()}
+  else if(c){cur=c.dataset.c;$("q").value="";chips();show();goTo("price")}
+  else if(s){$("q").value=s.dataset.s;chips();show();goTo("price")}
+  else if(b){const t=b.dataset.no,ok=()=>{b.textContent="Tersalin";setTimeout(()=>b.textContent="Salin nomor",1500)};navigator.clipboard?navigator.clipboard.writeText(t).then(ok,ok):ok()}
+});
+
+// ===== Isi halaman =====
+$("wa").href=$("wa1").href=link("Halo Hiverly Store, saya mau tanya produk.");
+$("cnt").textContent=nProd+" produk siap dipilih";
+$("cats").innerHTML=cats.map((c,i)=>"<button class=\"tile t"+(i%6)+"\" data-c=\""+esc(c)+"\"><div class=e>"+(ICON[c]||"&#128717;")+"</div><div class=n>"+esc(c)+"</div><small>"+D[c].length+" produk</small></button>").join("");
+$("topl").innerHTML=CFG.top.map((n,i)=>"<button class=card data-s=\""+esc(n)+"\"><span class=rk>"+(i+1)+"</span><div class=n>"+esc(n)+"</div><small>Lihat harga</small></button>").join("");
+$("prm").innerHTML=CFG.promo.length?CFG.promo.map(p=>"<div class=coupon><div class=l>&#127903;&#65039;</div><div class=r><span class=tg>PROMO</span><div class=n>"+esc(p.t)+"</div>"+esc(p.d)+(p.now?"<div class=n>"+(p.old?"<span class=old>"+fm(p.old)+"</span>":"")+fm(p.now)+"</div>":"")+"<small>"+esc(p.e||"")+"</small></div></div>").join(""):emp("Belum ada promo. Pantau terus ya.");
+const SOC=[["&#128172;","WhatsApp",CFG.wa,link("Halo Hiverly Store, saya mau tanya produk."),"#d6f5e3"],["&#9992;&#65039;","Telegram",CFG.tgh,CFG.tg,"#dff0ff"],["X","X",CFG.xh,CFG.x,"#ece4ff"],["&#128247;","Instagram",CFG.igh,CFG.ig,"#ffe1ec"],["&#128101;","Grup","Gabung",CFG.group,"#fff3cc"],["&#128226;","Saluran","Info stok",CFG.channel,"#ffe6d6"],["&#11088;","Testimoni","Bukti order",CFG.testiUrl,"#fff3cc"]].filter(x=>x[3]);
+const socHtml=SOC.map(([i,n,h,u,bg])=>"<a target=_blank rel=noopener href=\""+esc(u)+"\"><div class=c style=\"background:"+bg+"\">"+i+"</div><b>"+n+"</b><small>"+esc(h)+"</small></a>").join("");
+$("soc").innerHTML=$("soc2").innerHTML=socHtml;
+const payCard=([n,no,an])=>"<div class=card><small>"+esc(n)+"</small><div class=n>"+esc(no)+"</div><small style=\"margin-bottom:8px\">"+esc(an)+"</small><button class=cp data-no=\""+esc(no)+"\">Salin nomor</button></div>";
+$("ew").innerHTML=CFG.ew.map(payCard).join("");$("bk").innerHTML=CFG.bk.map(payCard).join("");
+$("qr").innerHTML="<div class=n>QRIS</div><small style=\"margin-bottom:10px\">Scan, bayar, lalu kirim bukti ke admin.</small><img src=\""+esc(CFG.qris)+"\" alt=\"QRIS Hiverly Store\" onerror=\"this.parentNode.innerHTML='<p>QRIS belum diunggah. Upload gambar QRIS ke repo dengan nama qris.jpg.</p>'\"><br><a download href=\""+esc(CFG.qris)+"\">Simpan gambar QRIS</a>";
+$("gar").innerHTML=CFG.gar.map(x=>"<li>"+esc(x)+"</li>").join("");
+$("klaim").href=link("Halo Hiverly Store, saya mau klaim garansi. Produk: \nNomor order atau bukti bayar: ");
+$("lysub").textContent="Setiap order dapat 1 stempel. Kumpulkan "+CFG.loyalNeed+" stempel untuk "+CFG.loyalReward+".";
+const stamps=n=>"<div class=stp>"+Array.from({length:CFG.loyalNeed},(_,i)=>"<i class="+(i<n?"on":"")+">"+(i<n?"&#9829;":i+1)+"</i>").join("")+"</div>";
+$("lq").oninput=()=>{const q=$("lq").value.trim().toLowerCase();if(!q){$("lc").innerHTML="";return}
+  const m=CFG.loyal.find(x=>x[0].toLowerCase().includes(q));
+  $("lc").innerHTML=m?"<div class=lcard><div class=n>"+esc(m[0])+"</div>"+stamps(m[1])+"<small>"+m[1]+" dari "+CFG.loyalNeed+" stempel</small></div>":"<div class=card>Kartu belum ditemukan. Order sekali dan minta admin membuatkan kartumu.</div>"};
+$("rk").innerHTML=CFG.loyal.length?"<div class=card><ol class=ls>"+[...CFG.loyal].sort((a,b)=>b[1]-a[1]).slice(0,5).map(x=>"<li>"+esc(x[0])+", "+x[1]+" stempel</li>").join("")+"</ol></div>":emp("Belum ada peringkat.");
+$("tl").innerHTML=CFG.tms.length?CFG.tms.map(([n,t,r])=>"<div class=card><b>"+esc(n)+"</b> <span class=tg>"+(r||5)+" DARI 5</span><p style=\"margin:6px 0 0\">"+esc(t)+"</p></div>").join(""):emp("Belum ada testimoni. Jadilah yang pertama.");
+$("tk").href=link("Halo Hiverly Store, ini testimoni saya:\nNama: \nProduk: \nTestimoni: ");
+$("fl").innerHTML=CFG.film.map(([t,p,d])=>"<button class=card data-s=\""+esc(p)+"\"><div class=n>"+esc(t)+"</div><small>"+esc(d)+"</small><small class=ac>Tonton di "+esc(p)+"</small></button>").join("");
+const sg=()=>{$("sn4").href=link("Kritik dan saran untuk Hiverly Store\nNama: "+($("sn1").value||"-")+"\nRating: "+$("sn2").value+" dari 5\nPesan: "+($("sn3").value||"-"))};
+["sn1","sn2","sn3"].forEach(i=>$(i).oninput=sg);sg();
+$("sn").innerHTML=CFG.snk.map(x=>"<li>"+esc(x)+"</li>").join("");
+
+// ===== Popup selamat datang =====
+const closeW=()=>{$("wm").hidden=true;try{sessionStorage.setItem("hv_w","1")}catch(e){}};
+try{if(!sessionStorage.getItem("hv_w"))$("wm").hidden=false}catch(e){}
+$("wx").onclick=$("wt").onclick=$("ws").onclick=closeW;
+
+// ===== Area owner (data tersimpan di HP ini, localStorage) =====
+let ord=LS.g("hv2_orders",[]),tab="ring",logged=false;
+const save=()=>LS.s("hv2_orders",ord);
+const D0=()=>{const d=new Date();d.setHours(0,0,0,0);return d};
+const pd=s=>{const[a,b,c]=s.split("-");return new Date(+a,b-1,+c)};
+const ad=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+const ymd=d=>d.toLocaleDateString("sv-SE");
+const fd=d=>d.toLocaleDateString("id-ID",{day:"numeric",month:"short",year:"numeric"});
+const dur=n=>n>=30&&n%30==0?n/30+" bulan":n+" hari";
+const info=o=>{const end=ad(pd(o.start),o.days),left=Math.round((end-D0())/864e5);return{end,left,st:left<0?"Habis":left<=3?"Segera":"Aktif"}};
+const wnum=x=>{x=(x||"").replace(/\D/g,"");return x.startsWith("0")?"62"+x.slice(1):x};
+const TABS=[["ring","Ringkasan"],["ord","Daftar order"],["cus","Pelanggan"],["sup","Supplier"],["kem","Kemajuan"]];
+const tbl=(l,del)=>l.length?"<div class=tb><table><thead><tr><th>FH</th><th>Username</th><th>Durasi</th><th>Berakhir</th><th>Pelanggan</th><th>Untung</th>"+(del?"<th></th>":"")+"</tr></thead><tbody>"+l.map(r=>"<tr><td>"+esc(r.o.s||"-")+"</td><td>"+esc(r.o.u||"-")+"</td><td>"+dur(r.o.days)+"<small>"+(r.left>=0?"sisa "+r.left+" hari":"lewat "+(-r.left)+" hari")+"</small></td><td>"+fd(r.end)+"<br><span class=\"bg "+r.st+"\">"+r.st+"</span></td><td>"+esc(r.o.c||"-")+"<small>"+esc(r.o.p)+"</small></td><td>"+fm(r.o.h-r.o.m)+"</td>"+(del?"<td><button class=x data-del=\""+r.i+"\">Hapus</button></td>":"")+"</tr>").join("")+"</tbody></table></div>":"<div class=card>Belum ada order. Catat order pertamamu di tab Daftar order.</div>";
+const waRem=r=>"https://wa.me/"+wnum(r.o.w)+"?text="+encodeURIComponent("Halo kak "+(r.o.c||"")+", masa aktif "+r.o.p+" kamu berakhir "+fd(r.end)+". Mau diperpanjang?");
+
+function owner(){
+  const T=D0(),mk=ymd(T).slice(0,7);
+  const rows=ord.map((o,i)=>({o,i,...info(o)})).sort((a,b)=>b.o.start.localeCompare(a.o.start)||b.i-a.i);
+  const act=rows.filter(r=>r.left>=0),soon=act.filter(r=>r.left<=3);
+  const un=ord.filter(o=>o.start.slice(0,7)==mk).reduce((a,o)=>a+o.h-o.m,0);
+  $("otd").textContent=T.toLocaleDateString("id-ID",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+  $("os").innerHTML=[["Total order",ord.length,"Semua transaksi"],["Order aktif",act.length,"Masih berjalan"],["Segera berakhir",soon.length,"Dalam 3 hari"],["Untung bulan ini",fm(un),T.toLocaleDateString("id-ID",{month:"long",year:"numeric"})]].map(([a,b,c])=>"<div class=card><small>"+a+"</small><div class=big>"+b+"</div><small class=ac>"+c+"</small></div>").join("");
+  $("tabs").innerHTML=TABS.map(([k,n])=>"<button data-t="+k+" aria-pressed="+(k==tab)+">"+n+"</button>").join("");
+  let h="";
+  if(tab=="ring"){
+    const rem=act.filter(r=>r.left<=3||(r.o.days>25&&!r.o.k&&T>=ad(pd(r.o.start),25)));
+    h="<div class=gt>Perlu diperhatikan</div><p class=ac style=\"margin:-6px 0 10px\">Masa aktif dan konfirmasi garansi setiap 25 hari</p>"+(rem.length?rem.map(r=>"<div class=card style=\"margin-bottom:12px\"><b>"+esc(r.o.p)+"</b>, "+esc(r.o.c||"-")+"<small>"+(r.left<=3?"Berakhir "+fd(r.end)+", sisa "+r.left+" hari":"Sudah 25 hari, saatnya konfirmasi garansi")+"</small><div class=mb>"+(r.o.w?"<a target=_blank rel=noopener href=\""+esc(waRem(r))+"\">Chat pelanggan</a>":"")+(!r.o.k&&r.o.days>25?"<button data-k=\""+r.i+"\">Sudah konfirmasi</button>":"")+"</div></div>").join(""):"<div class=card>Belum ada pengingat yang jatuh tempo. Semua aman! &#9825;</div>")+"<div class=gt>Order terbaru</div>"+tbl(rows.slice(0,5),false)+(rows.length>5?"<div class=mb><button data-t=ord>Lihat semua</button></div>":"");
+  }else if(tab=="ord"){
+    h="<div class=gt>Catat order</div><div class=card><div class=fm><input class=in id=fc placeholder=\"Nama pelanggan\" aria-label=\"Nama pelanggan\"><input class=in id=fw placeholder=\"Nomor WA (opsional)\" inputmode=tel aria-label=\"Nomor WA\"><input class=in id=fu placeholder=\"Username akun\" aria-label=\"Username akun\"><input class=in id=fs placeholder=\"Supplier (FH)\" aria-label=\"Supplier\"><input class=\"in w2\" id=fp placeholder=\"Produk, misalnya Netflix 1P2U\" aria-label=\"Produk\"><input class=in id=fdu type=number inputmode=numeric list=dl placeholder=\"Durasi (hari)\" aria-label=\"Durasi hari\"><datalist id=dl><option value=1><option value=3><option value=7><option value=14><option value=30><option value=60><option value=90><option value=180><option value=365></datalist><input class=in id=fst type=date value=\""+ymd(T)+"\" aria-label=\"Tanggal mulai\"><input class=in id=fh type=number inputmode=numeric placeholder=\"Harga jual (Rp)\" aria-label=\"Harga jual\"><input class=in id=fmo type=number inputmode=numeric placeholder=\"Modal (Rp)\" aria-label=\"Modal\"></div><p class=err id=fe></p><button class=\"btn blk\" id=fa>Simpan order</button></div><div class=gt>Semua order</div><input class=in id=osq placeholder=\"Cari pelanggan, produk, atau username\" aria-label=\"Cari order\"><div id=otb></div>";
+  }else if(tab=="cus"){
+    const g={};ord.forEach(o=>{const k=(o.c||"-").toLowerCase(),x=g[k]=g[k]||{n:o.c||"-",c:0,t:0,w:""};x.c++;x.t+=o.h;x.w=x.w||o.w});
+    const l=Object.values(g).sort((a,b)=>b.c-a.c);
+    h="<div class=gt>Pelanggan</div>"+(l.length?"<div class=g2>"+l.map(x=>"<div class=card><div class=n>"+esc(x.n)+"</div><small>"+x.c+" order, total "+fm(x.t)+"</small><small>"+Math.min(x.c,CFG.loyalNeed)+" dari "+CFG.loyalNeed+" stempel</small>"+(x.w?"<div class=mb><a target=_blank rel=noopener href=\"https://wa.me/"+wnum(x.w)+"\">Chat WhatsApp</a></div>":"")+"</div>").join("")+"</div>":"<div class=card>Belum ada pelanggan.</div>")+"<p style=\"color:var(--mut)\">Stempel loyalty card ini dihitung dari jumlah order. Salin ke CFG.loyal supaya tampil di website.</p>";
+  }else if(tab=="sup"){
+    const g={};rows.forEach(r=>{const k=(r.o.s||"-").toLowerCase(),x=g[k]=g[k]||{n:r.o.s||"-",c:0,a:0,m:0};x.c++;x.m+=r.o.m;if(r.left>=0)x.a++});
+    const l=Object.values(g).sort((a,b)=>b.c-a.c);
+    h="<div class=gt>Supplier</div>"+(l.length?"<div class=g2>"+l.map(x=>"<div class=card><div class=n>"+esc(x.n)+"</div><small>"+x.c+" order, "+x.a+" masih aktif</small><small>Total modal "+fm(x.m)+"</small></div>").join("")+"</div>":"<div class=card>Belum ada supplier.</div>");
+  }else{
+    const tg=LS.g("hv2_target",0),pc=tg>0?Math.min(100,Math.max(0,un/tg*100)):0,ms=[];
+    for(let i=5;i>=0;i--){const d=new Date();d.setDate(1);d.setMonth(d.getMonth()-i);const k=ymd(d).slice(0,7),a=ord.filter(o=>o.start.slice(0,7)==k);ms.push([k.slice(5),a.reduce((x,o)=>x+o.h-o.m,0)])}
+    const mx=Math.max(1,...ms.map(m=>m[1])),c={};ord.forEach(o=>c[o.p]=(c[o.p]||0)+1);
+    const tp=Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,3);
+    const ck=[["Nomor WhatsApp admin sudah diganti",WA!=="6281234567890"],["Nomor pembayaran sudah diisi",![...CFG.ew,...CFG.bk].some(x=>/x{4}/.test(x[1]))],["Sosmed owner sudah diisi",!!(CFG.tg||CFG.ig||CFG.x)],["Testimoni sudah ada",CFG.tms.length>0],["Loyalty card sudah ada member",CFG.loyal.length>0]];
+    h="<div class=gt>Kemajuan website</div><div class=card><small>Untung bulan ini terhadap target</small><div class=pb><i style=\"width:"+pc+"%\"></i></div><b>"+fm(un)+"</b>"+(tg>0?" dari "+fm(tg)+" ("+Math.round(pc)+" persen)":"")+"<input class=in id=tgi type=number inputmode=numeric placeholder=\"Target untung bulanan (Rp)\" aria-label=\"Target bulanan\" style=\"margin-top:10px\"></div><div class=card style=\"margin-top:14px\"><small>Untung 6 bulan terakhir</small><div class=bars>"+ms.map(([k,v])=>"<div><span style=\"height:"+Math.max(3,Math.round(Math.max(v,0)/mx*84))+"px\"></span>"+k+"</div>").join("")+"</div></div><div class=card style=\"margin-top:14px\"><small>Produk terlaris dari catatanmu</small>"+(tp.length?"<ol class=ls>"+tp.map(([p,n])=>"<li>"+esc(p)+", "+n+" order</li>").join("")+"</ol>":"Belum ada data.")+"</div><div class=card style=\"margin-top:14px\"><small>Kelengkapan website</small><ul class=ls>"+ck.map(([t,o])=>"<li>"+(o?"Selesai: ":"Belum: ")+t+"</li>").join("")+"</ul></div><div class=gt>Data</div><div class=mb><button id=bk1>Salin backup</button><button id=bk2>Pulihkan backup</button></div><small>Data order hanya ada di HP ini. Salin backup secara rutin ke catatanmu.</small>";
+  }
+  $("ot").innerHTML=h;
+  if(tab=="ord"){const dr=()=>{const q=($("osq").value||"").toLowerCase();$("otb").innerHTML=tbl(rows.filter(r=>[r.o.c,r.o.p,r.o.u,r.o.s].join(" ").toLowerCase().includes(q)),true)};$("osq").oninput=dr;dr()}
+  if(tab=="kem")$("tgi").onchange=()=>{LS.s("hv2_target",+$("tgi").value||0);owner()};
+}
+function addOrder(){
+  const g=i=>$(i).value.trim(),p=g("fp"),days=+g("fdu"),h=+g("fh");
+  if(!p||!days||!h){$("fe").textContent="Isi produk, durasi, dan harga jual dulu ya.";return}
+  ord.push({c:g("fc"),w:g("fw"),u:g("fu"),s:g("fs"),p,days,start:g("fst")||ymd(D0()),h,m:+g("fmo")||0});save();owner();
+}
+$("own").addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.t){tab=b.dataset.t;owner()}
+  else if(b.dataset.del!=null){if(confirm("Hapus order ini?")){ord.splice(+b.dataset.del,1);save();owner()}}
+  else if(b.dataset.k!=null){ord[+b.dataset.k].k=true;save();owner()}
+  else if(b.id=="fa")addOrder();
+  else if(b.id=="bk1"){const t=JSON.stringify(ord);navigator.clipboard?navigator.clipboard.writeText(t).then(()=>alert("Backup tersalin. Simpan di catatan."),()=>prompt("Salin backup ini:",t)):prompt("Salin backup ini:",t)}
+  else if(b.id=="bk2"){const t=prompt("Tempel backup di sini:");if(!t)return;try{const a=JSON.parse(t);if(Array.isArray(a)){ord=a;save();owner()}}catch(x){alert("Backup tidak valid")}}
+});
+const closeOwner=()=>{$("own").hidden=true;document.body.style.overflow=""};
+$("oo").onclick=()=>{$("own").hidden=false;document.body.style.overflow="hidden";$("og").hidden=logged;$("od").hidden=!logged;if(logged)owner();else $("pin").focus()};
+$("pgo").onclick=()=>{if($("pin").value===CFG.pin){logged=true;$("pin").value="";$("og").hidden=true;$("od").hidden=false;owner()}else{$("pin").value="";$("pin").placeholder="PIN salah, coba lagi"}};
+$("pin").onkeydown=e=>{if(e.key=="Enter")$("pgo").click()};
+$("pcl").onclick=closeOwner;
+$("bk3").onclick=()=>{logged=false;closeOwner()};
+
+chips();show();drawCart();route();
+</script>
+</body>
+  </html>
